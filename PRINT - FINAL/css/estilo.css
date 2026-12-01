@@ -1,0 +1,1195 @@
+html{background-color: lightgray;}
+body{background-color: rgb(255, 245, 232);border: solid 0px black; font-size-adjust: 100%}
+body {width: 1000px; margin: 0px auto 0px auto;}
+figure {margin: 0px;}
+
+h1, h2, h3 {font-family: "Ubuntu", sans-serif;}
+.oi {font-family: "Ubuntu", sans-serif;}
+
+/*footer geral*/
+.centro {text-align: center;
+    background-color: #400B15;
+    color: white;
+    padding-top: 4px;
+    padding-bottom: 4px;}
+.coluna6 {display: flex;
+     flex-direction: row;
+     margin-top:25px;}
+.coluna7 {display: flex;
+   flex-direction: row;
+   align-items: center;
+   margin-left:180px;}
+form {box-shadow: 10px;
+ width: 320px;}
+.emargem {margin-left: 20px;}
+.amargem {margin-left: 25px;
+     margin-right: 20px;}
+.omargem {margin-left: 20px;
+     margin-right: 38px}
+/* nav geral*/
+ul, li {display: flex;
+   justify-content: center;
+   text-decoration: none;
+   clear: both; 
+   font-weight: bold;
+   color: rgb(139, 0, 12);}
+ul {padding-inline-start: 0px;}
+.oi:link, .oi:visited {background-color: #BF0426;
+                  color: white;
+                  padding: 14px 25px;
+                  text-align: center;
+                  text-decoration: none;
+                  display: inline-block;
+                  border-radius: 8px;
+                  margin: 5px;}
+.oi:hover, .oi:active {background-color: red;}     
+a {text-decoration: none;
+   color: #BF0426;}
+.centropagina {text-align: center;
+	clear: both; 
+	font-weight: bold;}
+/* barra de navegação personagens geral*/
+.coluna5 {display: flex;
+flex-direction: row;
+justify-content: center;
+margin-top: 80px;}
+.centrotexto2 {text-align: center; 
+   margin: 10px;}
+/*cor dos links no texto*/
+.vermelho {color: #BF0426;}
+
+
+/*-------------------------------Abner----------------------------------------------*/
+/* Incio da edição pagina Autor */
+
+/* altera o texto do titulo */
+.x2 {
+    display: flex;
+    justify-content: center;
+}
+
+/* Altera a Caixa de texto inteira do titulo */
+.x3 {
+    background-color: #BF0426;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    border-style:initial;
+    position: relative;
+    left: 15px;
+    width: 300px;
+    color: white;
+}
+
+/* altera todo conteudo principal */
+.x1 {
+    display: flex;
+    flex-direction: column;
+    margin-right: 25px;
+    margin-left: 25px;
+}
+
+/* o x4 alinha o texto e a imagem na mesma linha*/
+.x4 {
+    display:flex;
+}
+
+/* o x6 alinha o texto em coluna*/
+/* controla a caixa de bibliografia e imagem da autora */
+.x6 {
+    display: flex;
+    flex-direction: column;
+    width: 700px;
+    font-size: 0.9em;
+    padding: 0.5px;
+    margin-left: 20px;
+    border: 1px solid;
+    padding: 5px;
+    border-style: groove gray;
+}
+/* Altera o Primeiro e segundo paragrafo do texto */
+.x5 {
+    display: flex;
+    flex-direction: column;
+    margin-right: 20px;
+    margin: 0px auto;
+}
+
+/*Essa parte coloca o texto embaixo da imagem*/
+.bibliografia{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-left: 2px;
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+.bibliografia1 {
+    display: flex;
+    margin-top: auto;
+}
+
+/* altera a imagem no meio do texto */
+.x7{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+/* altera a ultima imagem do texto */
+.x8{
+    display: block;
+    margin: 0px auto;
+
+}
+
+/* Fim edição pagina Autor */
+
+
+/* Inicio da edição da pagina livro */
+
+/* Altera todo titulo da pagina */
+.y2 {
+    background-color: #BF0426;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    border-style:initial;
+    position: relative;
+    left: 15px;
+    width: 300px;
+    color: white;
+}
+
+/* Altera todo o quadro do subtitulo da pagina */
+.y5{
+    background-color: #BF0426;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    border-style:initial;
+    position: relative;
+    left: 15px;
+    width: 350px;
+    height: 30px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+/* Altera o texto do subtitulo da pagina */
+.y6{
+    margin-top: 5px;
+} 
+
+ figure{
+    margin: 0px;
+ }
+
+ /* Altera todo o texto principal do site */
+.y1{
+    display: flex;
+    flex-direction: column;
+    margin-right: 25px;
+    margin-left: 25px;
+}
+
+/* O y3 matem a imagem e o primeiro e segundo paragrafo na mesma linha */
+.y3{
+    display: flex;
+}
+
+/* Altera a primeira imgem do texto */
+.y4 {
+    margin-right: 20px;
+}
+
+/* Fim da edição pagina Livro */
+
+/* Inicio da edição pagina Funsões do Estado */
+
+
+ /* caixas de titulos em cima das caixas de texto */
+ .z4{
+    margin-top: 20px;
+    width: 150px;
+    height: 30px;
+    font-size: 0.9em;
+    border: 2px solid;
+    text-align: center;
+    background-color: #BF0426;
+    color: white;
+ }
+
+/* Altera todo o conteudo principal */
+.z1 {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin-top: 10px;
+    margin-right: 25px;
+    margin-left: 25px;
+} 
+
+/* Caixa Base dos textos e imagens */
+.z6{
+    display: flex;
+    border: 2px solid;
+    margin-top: 15px;
+    background-color: #400B15;
+}
+
+/* Altera a caida de texto dentro da section z6 */
+.z7 { 
+    display: flex;
+    flex-direction: column;
+    padding: 3px;
+    background-color:#F0E4DD;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-right: 5px;
+}
+
+/* Titulo dentro do texto */
+.z8{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: -25px;
+    margin-top: -10px;
+    margin-left: 5px;
+}
+
+.z9{
+    display: flex;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+/* Titulo da Página */
+.z2{
+    display: flex;
+    justify-content: center;
+}
+
+/* caixa de Texto do Titulo da Página */
+.z3{
+    display: flex;
+    width: 250px;
+    height: 30px;
+    border: 2px solid;
+    background-color: #BF0426;
+    justify-content: center;
+    margin: auto;
+    color: white;
+}
+
+/* coloca uma distancia das imagens para o quadro */
+.imagem {
+    margin-right: 5px;
+    margin-left: 5px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+/* Altera a posição do titulo dos quadros */
+.z5 {
+    position: relative;
+    bottom: 16px;
+}
+
+/* Fim edição pagina Funções do Estado */
+
+/*-------------------------------Cristiane-------------------------------------------*/
+/*-----Graphic-----*/
+.novel {background-color:   rgb(255, 245, 232);
+        display: flex;
+        flex-wrap: wrap;
+        margin: auto;
+        flex-direction: row-reverse;}
+
+.novel1 {background-color:   rgb(255, 245, 232);
+         margin: 25px;
+         width: 300px;
+         text-align: center;
+         position: relative;}
+
+.novel2 {background-color:   rgb(255, 245, 232);
+         width: 600px;   
+         margin: 25px;
+         margin-top: 0px;}
+
+.imagnovel {background-color:   rgb(255, 245, 232);
+            display: flex;
+            flex-wrap: wrap;
+            margin: auto;
+            flex-direction: row;
+            justify-content: center;}
+
+.imagnovel1{background-color: rgb(255, 245, 232);
+            width: 300px;
+            height: 250px;
+            margin: 10px;
+            text-align: center;}
+                
+.imagnovel2 {background-color:  rgb(255, 245, 232);
+            width: 300px;
+            height: 250px;    
+            margin: 10px;
+            text-align: center;}
+
+.imagnovel3 {background-color:  rgb(255, 245, 232);
+            width: 300px;
+            height: 250px;    
+            margin: 10px;
+            text-align: center;}
+
+.boxnovel {background-color:   rgb(255, 245, 232);
+            display: flex;
+            flex-wrap: wrap;
+            margin: auto;
+            flex-direction: row;}
+
+.boxnovel1{background-color:   rgb(255, 245, 232);
+            margin: 25px;   
+            width: 400px;}
+                        
+.boxnovel2 {background-color:   rgb(255, 245, 232);
+            margin: 5px;    
+            width: 500px;}
+
+.capasnovel {margin-top: 30px;}
+/*-----Fred-----*/
+.letragrande {text-transform: uppercase; 
+              font-weight: normal;}
+
+.tituloh1 {text-transform: uppercase; 
+            font-weight: normal; 
+            font-weight: bold; 
+            font-size: 20}
+
+.centropagina {text-align: center;clear: both; font-weight: bold;}
+
+.espaco {margin-bottom: 50px;}
+
+
+/*Quadrado do lado direito*/
+.textodireito {width:270px; 
+                margin-top:0px; 
+                float:right;
+                margin-left: 5px;
+                margin-bottom: 15px;
+                margin-right: 25px;
+                margin-top: 10px;}
+
+/*texto do lado do quadrado*/
+.textoesquerdo {width: 670px; 
+                margin-top: 0px;  
+                float:left; 
+                margin-left: 25px;
+                margin-bottom: 0px;
+                margin-right: 5px;
+                margin-top: 10px;}
+    
+/*Os outros textos*/
+.texto02 {margin-left: 25px; 
+        margin-right: 25px;
+        margin-top: 20px;}
+
+.texto3 {line-height: 0em;
+         text-indent: 0em;}
+
+.texto4 {line-height: 1.9em;                   
+         text-align: left;
+         margin-left: 5px;}
+
+.texto5 {margin-left: 10px; 
+         margin-right: 0px;
+         margin-top: 10px;}
+
+.texto6 {margin-left: 10px; 
+         margin-right: 10px;
+         margin-top: 10px;           
+         text-align: center;}
+
+   
+
+/*as 03 tabelas no centro da pagina*/
+td, table, th {border: solid 1px black;border-spacing: 0;
+                width: 200px;}
+
+/*colocando a imagem no centro*/
+.centro {align-items: center;}
+
+/*tamanho da tabela*/
+.tamanhotabelaF {height: 150px; vertical-align: top; line-height: 0.9;
+                padding: 5px;}
+.tamanhotabelaF2 {height: 150px; vertical-align: top; line-height: 0.9;
+                padding: 5px;}
+
+/*posicionamento das tabelas*/
+.tabela01 {display: inline-block;
+            margin-left: 25px;
+            margin-right: 25px;
+            margin-bottom: 10px;
+            margin-top: 20px;}
+                    
+.tabela02 {margin-left: 120px;}
+.tabela03 {margin-right: 120px;}
+
+.cores {background-color: rgb(196, 102, 102);}
+
+.margem {margin: 5px;
+        padding: 5px;}
+/*-----Filme-----*/
+/* ajuste imagem e texto página filme */
+
+.filme {background-color:  rgb(255, 245, 232);
+        display: flex;
+        flex-wrap: wrap;
+        margin: auto;
+        flex-direction: row;}
+
+.filme1 {background-color: rgb(255, 245, 232);
+        margin: auto;
+        margin-top: 20px;
+        width: 300px;
+        text-align: center;
+        position:relative;}
+
+.filme2 {background-color:  rgb(255, 245, 232);
+        width: 600px;
+        margin: auto;
+        line-height: 1.5em;
+        text-indent: 1em;}
+
+/* espaçamento entre imagens */
+.imagkate {margin-top: 30px;}
+
+/*-------------------------------Gabriel--------------------------------------------*/
+/*-----Home-----*/
+.figure {display: flex;
+    justify-content: center;
+    display: inline;
+}
+
+.batata {display: flex;
+    justify-content: center;
+}
+
+
+.fotodaautora {display: flex;
+               flex-direction: row;
+               justify-content: center;}
+
+.autora {margin-top: 60px;}
+
+.aside {margin-top: 50px;}
+
+.serie {display: block;
+   margin: 0px auto;
+   
+}
+
+.caption {display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.texto01 {margin-bottom: 50px;}
+
+/*Os textos*/
+.texto01 {margin-left: 25px; 
+    margin-right: 25px;
+    margin-top: 20px;}
+
+.texto1 {line-height: 1.5em;
+  text-indent: 1em;}
+
+
+/*-----Nick e Serena-----*/
+/*Formatação dos textos*/
+.letragrande {text-transform: uppercase; 
+    font-weight: normal;}
+.tituloh1 {text-transform: uppercase; 
+    font-weight: normal; 
+    font-weight: bold; 
+    font-size: 20}
+.centropagina {text-align: center;clear: both; font-weight: bold;}
+.espaco {margin-bottom: 50px;}
+
+
+/*Quadrado do lado direito*/
+.textodireito {width:270px; 
+    height: 410px;
+    margin-top:0px; 
+    float:right;
+    margin-left: 5px;
+    margin-bottom: 30px;
+    margin-right: 25px;
+    margin-top: 10px;
+}
+
+/*texto do lado do quadrado*/
+.textoesquerdo {width: 670px; 
+    margin-top: 0px;  
+    float:left; 
+    margin-left: 25px;
+    margin-bottom: 0px;
+    margin-right: 5px;
+    margin-top: 10px;}
+    
+/*Os outros textos*/
+.texto02 {margin-left: 25px; 
+          margin-right: 25px;
+          margin-top: 25px;
+          }
+
+.texto3 {line-height: 1.5em;
+        text-indent: 1em;}
+
+.texto4 {line-height: 0.9em;
+         text-indent: 0.4em;}
+
+.texto5 {line-height: 1.3em;}
+
+.Atualizado {
+    margin-left: 25px; 
+          margin-right: 25px;
+          margin-top: 20px;
+}
+   
+
+/*as 03 tabelas no centro da pagina*/
+td, table, th {border: solid 1px black;border-spacing: 0;
+              width: 200px;}
+
+/*colocando a imagem no centro*/
+.centro {align-items: center;}
+
+/*tamanho da tabela*/
+.tamanhotabela {height: 302px; vertical-align: top; line-height: 0.9;
+                padding: 5px;}
+.tamanhotabela2 {height: 302px; vertical-align: top; line-height: 0.9;
+                 padding: 5px;}
+
+/*posicionamento das tabelas*/
+.tabela01 {display: inline-block;
+           margin-left: 25px;
+           margin-right: 25px;
+           margin-bottom: 10px;
+           margin-top: 10px;}
+.tabela02 {margin-left: 120px;}
+.tabela03 {margin-right: 120px;}
+
+.cores {background-color: rgb(196, 102, 102);}
+.margem {margin: 5px;
+        padding: 5px;}
+
+
+/*-----Sobre-----*/
+/* h1 */
+.h1 {display: flex;
+    justify-content: center;
+}
+.fig {text-align: center;
+      margin: 25px;}
+
+.sec {display: flex;}
+
+.fig2 {display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.esquerda {display: flex;
+    flex-direction: row-reverse;
+}
+
+.art {display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/*Os textos*/
+.sobre {margin-left: 25px; 
+    margin-right: 25px;
+    margin-top: 20px;}
+
+.sobre {line-height: 1.5em;
+  text-indent: 1em;}
+
+/*-------------------------------Jackeline------------------------------------------*/
+/*----série----*/
+/* formatação dos textos */
+.letragrande {text-transform: uppercase; 
+	font-weight: normal;}
+.gojy {text-transform: uppercase; 
+	font-weight: normal; 
+	font-weight: bold; 
+	font-size: 25px;}
+.centropagina {text-align: center;
+	clear: both; 
+	font-weight: bold;}
+p {line-height: 1.5em;
+	text-indent: 1em;} /* COLOCA COMO CLASSE AQUI*/
+.texto3 {line-height: 1.5em;
+	     text-indent: 1em;}
+
+/* posicionando as paginas */
+.morango {display: flex;
+          flex-direction: column;
+          margin: 20px;}
+.amora {display: flex;
+          flex-direction: row-reverse;}
+.groselha {display: flex;
+          flex-direction: column;
+          margin-left: 5px;}
+.melancia {display: flex;
+          flex-direction: row;
+          justify-content: space-around;}
+.maca {text-align: center;
+	         margin-bottom: 10px;}
+.framboesa {margin-left: 15px;}
+
+/*----offred----*/
+/*Quadrado do lado direito*/
+.textodireito {width:270px; 
+	margin-top:0px; 
+	float:right;
+    margin-left: 5px;
+	margin-bottom: 15px;
+	margin-right: 25px;
+    margin-top: 10px;}
+
+/*texto do lado do quadrado*/
+.textoesquerdo {width: 670px; 
+	margin-top: 0px;  
+	float:left; 
+    margin-left: 25px;
+	margin-bottom: 0px;
+	margin-right: 5px;
+    margin-top: 10px;}
+
+/*Os outros textos*/
+.mirtilo {margin-left: 25px; 
+    margin-right: 25px;
+    margin-top: 20px;}
+.uva {line-height: 1.5em;
+  text-indent: 1em;}
+.acai {line-height: 0.9em;
+   text-indent: 0.4em;}
+.jabuticaba {line-height: 1.3em;}
+.jambu {margin-left: 25px;}
+
+/*as 03 tabelas no centro da pagina*/
+td, table, th {border: solid 1px black;border-spacing: 0;
+    width: 200px;}
+
+/*colocando a imagem no centro*/
+.centro {align-items: center;
+margin: 0px;}
+
+/*tamanho da tabela*/
+.tamanho01 {height: 228px; vertical-align: top; line-height: 0.9;
+      padding: 5px;}
+.tamanho02 {height: 258px; vertical-align: top; line-height: 0.9;
+       padding: 5px;}
+
+/*posicionamento das tabelas*/
+.tabela01 {display: inline-block;
+ margin-left: 25px;
+ margin-right: 25px;
+ margin-bottom: 10px;
+ margin-top: 10px;}
+.tabela02 {margin-left: 120px;}
+.tabela03 {margin-right: 120px;}
+.cores {background-color: rgb(196, 102, 102);}
+.margem {padding: 5px;}
+
+
+/*----curiosidades----*/
+/* formatação de texto*/
+.letragrande {text-transform: uppercase; 
+	font-weight: normal;}
+.melao {text-transform: uppercase; 
+	font-weight: normal; 
+	font-weight: bold; 
+	font-size: 20;}
+.italico {font-style: italic;}
+
+/* posicionamento conteudo */
+.banana {margin-left: 25px;
+	    margin-bottom: 10px;
+	    margin-right: 25px;
+        margin-top: 10px;}
+
+/* Posicionamento imagens*/
+.duascolunas {display: flex;
+             flex-direction: row;
+			 justify-content: space-around;}
+
+/* Responsividade para tablets e celulares */
+@media screen and (max-width: 1023px) {
+    body {
+        --margem-lateral: clamp(12px, 3vw, 25px);
+        --largura-ficha: 266px;
+        width: min(100%, 1000px);
+        overflow-wrap: anywhere;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-inline: var(--margem-lateral);
+    }
+
+    .oi:link, .oi:visited {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+        min-height: 44px;
+        margin: 0;
+        padding: 10px 16px;
+        line-height: 1.25;
+    }
+
+    .coluna5 {
+        flex-wrap: wrap;
+        gap: 16px;
+        margin-top: clamp(32px, 6vw, 60px);
+        padding-inline: var(--margem-lateral);
+    }
+
+    .coluna5 > a {
+        width: min(150px, calc((100% - 64px) / 5));
+    }
+
+    .centrotexto2 {
+        margin: 0;
+    }
+
+    .centrotexto2 img {
+        display: block;
+        width: 100%;
+    }
+
+    /* Rodapé e formulário */
+    .coluna6, .coluna7 {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .coluna6 {
+        align-items: center;
+        gap: 16px 24px;
+        margin-top: 20px;
+        padding-inline: var(--margem-lateral);
+    }
+
+    .coluna7 {
+        gap: 12px;
+        margin-left: 0;
+        min-width: 0;
+    }
+
+    .emargem, .amargem, .omargem {
+        margin: 0;
+    }
+
+    .emargem a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 44px;
+        min-height: 44px;
+    }
+
+    .coluna7 form {
+        width: 320px;
+        max-width: 100%;
+    }
+
+    .coluna7 fieldset {
+        min-width: 0;
+        margin: 0;
+        padding-inline: 10px;
+    }
+
+    .coluna7 .duascolunas {
+        align-items: center;
+        gap: 8px;
+    }
+
+    .coluna7 input {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .coluna7 input, .coluna7 button {
+        box-sizing: border-box;
+        min-height: 44px;
+        font-size: 1rem;
+    }
+
+    .coluna7 form p {
+        margin: 8px 0 0;
+        text-indent: 0;
+    }
+
+    /* Páginas com imagens e texto lado a lado */
+    .texto01, .texto02, .mirtilo, .Atualizado, .jambu, .banana,
+    .morango, .x1, .y1, .z1, .fotodaautora, .sec, .esquerda {
+        margin-inline: var(--margem-lateral);
+    }
+
+    .serie {
+        max-width: calc(100% - 2 * var(--margem-lateral));
+    }
+
+    .duascolunas > figure, .x5, .z7, .art, .amora > article {
+        min-width: 0;
+    }
+
+    .fotodaautora, .sec, .esquerda {
+        align-items: center;
+        gap: 20px;
+    }
+
+    .fotodaautora > figure {
+        width: min(425px, 55%);
+    }
+
+    .autora {
+        margin-top: 0;
+    }
+
+    .fig {
+        flex: 0 0 min(264px, 40%);
+        margin: 16px 0;
+    }
+
+    .sobre {
+        margin-inline: 0;
+    }
+
+    .x3, .y2, .y5 {
+        left: auto;
+        box-sizing: border-box;
+        max-width: 100%;
+        padding-inline: 8px;
+        text-align: center;
+    }
+
+    .x4 {
+        gap: 20px;
+    }
+
+    .x6 {
+        flex: 0 0 min(237px, 38%);
+        align-self: flex-start;
+        box-sizing: border-box;
+        width: auto;
+        margin-left: 0;
+    }
+
+    .x6 img {
+        align-self: center;
+    }
+
+    .bibliografia1 {
+        display: block;
+        text-indent: 0;
+    }
+
+    .y4 {
+        flex: 0 0 min(200px, 33%);
+    }
+
+    .y5 {
+        align-items: center;
+        min-height: 30px;
+        height: auto;
+        padding-block: 4px;
+    }
+
+    .y6 {
+        margin: 0;
+    }
+
+    .z3 {
+        align-items: center;
+        min-height: 30px;
+        height: auto;
+        text-align: center;
+    }
+
+    .z6 {
+        align-items: flex-start;
+    }
+
+    .z6 > img {
+        flex: none;
+        width: min(200px, 33%);
+    }
+
+    .z7 {
+        flex: 1;
+        margin-inline: 5px;
+    }
+
+    .z8 {
+        margin-block: 0;
+    }
+
+    .z8 h3, .z9 p {
+        margin-block: 8px;
+    }
+
+    .filme, .novel, .boxnovel {
+        flex-wrap: nowrap;
+        gap: 20px;
+        margin-inline: var(--margem-lateral);
+    }
+
+    .filme1, .filme2, .novel1, .novel2, .boxnovel1, .boxnovel2 {
+        width: auto;
+        min-width: 0;
+        margin: 0;
+    }
+
+    .filme1, .novel1 {
+        flex: 0 0 min(300px, 34%);
+    }
+
+    .boxnovel1 {
+        flex: 0 0 min(400px, 42%);
+    }
+
+    .filme2, .novel2, .boxnovel2 {
+        flex: 1;
+    }
+
+    .filme + .filme, .imagnovel, .boxnovel {
+        margin-top: 24px;
+    }
+
+    .imagnovel {
+        gap: 16px;
+        margin-inline: var(--margem-lateral);
+    }
+
+    .imagnovel > section {
+        flex: 1 1 180px;
+        height: auto;
+        max-width: 300px;
+        margin: 0;
+    }
+
+    /* Galerias da série */
+    .amora {
+        gap: 16px;
+    }
+
+    .amora > article {
+        flex: 1;
+    }
+
+    .amora > aside {
+        flex: 0 0 min(270px, 27%);
+    }
+
+    .amora > aside p, .framboesa p.centropagina {
+        text-align: center;
+        text-indent: 0;
+    }
+
+    .framboesa, .groselha {
+        margin-left: 0;
+    }
+
+    .melancia {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    /* Páginas dos personagens */
+    .textoesquerdo {
+        width: calc(100% - var(--largura-ficha) - 16px - 2 * var(--margem-lateral));
+        margin-inline: var(--margem-lateral) 0;
+    }
+
+    .textodireito {
+        width: var(--largura-ficha);
+        height: auto;
+        margin-inline: 16px var(--margem-lateral);
+    }
+
+    section:has(> .textodireito) + :is(header, section) {
+        clear: both;
+    }
+
+    aside:has(> .tabela01) {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        justify-content: center;
+        clear: both;
+        gap: 16px;
+        padding-inline: var(--margem-lateral);
+    }
+
+    .tabela01 {
+        flex: 1 1 180px;
+        max-width: 270px;
+        min-width: 0;
+        margin: 0;
+    }
+
+    table {
+        width: 100%;
+        table-layout: fixed;
+    }
+
+    th, td {
+        width: auto;
+    }
+
+    .tabela01 td {
+        height: auto;
+        line-height: 1.35;
+    }
+
+    .tabela01 .texto4, .tabela01 .acai {
+        line-height: 1.35;
+    }
+
+    .tabela02, .tabela03 {
+        margin-inline: 0;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    nav ul {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .oi:link, .oi:visited {
+        width: 100%;
+        padding-inline: 8px;
+    }
+
+    .coluna5 > a {
+        width: min(150px, calc((100% - 16px) / 2));
+    }
+
+    .coluna6, .fotodaautora, .x4, .y3, .z6, .sec, .esquerda,
+    .filme, .boxnovel, .amora {
+        flex-direction: column;
+    }
+
+    .coluna7 {
+        width: min(320px, 100%);
+    }
+
+    .fotodaautora > figure {
+        width: min(425px, 100%);
+    }
+
+    .autora {
+        text-align: center;
+    }
+
+    .autora p {
+        margin-block: 8px;
+        text-indent: 0;
+    }
+
+    .fig, .x6, .y4 {
+        flex: none;
+        align-self: center;
+    }
+
+    .x6, .y4 {
+        margin-inline: auto;
+    }
+
+    .x6 {
+        width: min(280px, 100%);
+    }
+
+    .z1 {
+        padding-inline: 0;
+    }
+
+    .z6 {
+        align-items: stretch;
+    }
+
+    .z6 > img {
+        align-self: center;
+        width: min(200px, 100%);
+    }
+
+    .sec, .esquerda {
+        gap: 0;
+    }
+
+    .novel, article.filme {
+        flex-direction: column-reverse;
+    }
+
+    .filme1, .novel1, .boxnovel1 {
+        flex: none;
+        align-self: center;
+        width: min(300px, 100%);
+    }
+
+    .boxnovel1 {
+        width: min(400px, 100%);
+    }
+
+    .imagnovel > section {
+        flex-basis: 240px;
+    }
+
+    .amora > aside {
+        display: grid;
+        align-items: end;
+        gap: 12px;
+    }
+
+    .amora > aside, .melancia {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .amora > aside p {
+        margin: 0;
+    }
+
+    .textoesquerdo, .textodireito {
+        float: none;
+    }
+
+    .textoesquerdo {
+        width: auto;
+        margin-inline: var(--margem-lateral);
+    }
+
+    .textodireito, .tabela01 {
+        width: min(320px, calc(100% - 2 * var(--margem-lateral)));
+        margin-inline: auto;
+    }
+
+    .tabela01 {
+        flex-basis: 100%;
+        max-width: 320px;
+    }
+}
